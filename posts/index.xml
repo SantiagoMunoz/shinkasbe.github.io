@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Shin Kasbe</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Shin Kasbe</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 20 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Engineering by substraction/Safety by design</title>
+      <link>http://localhost:1313/posts/safety-by-design/</link>
+      <pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/safety-by-design/</guid>
+      <description>&lt;p&gt;One of the things I remember most fondly from studying industrial&#xA;engineering is learning about poka-yoke: the Japanese term, coined at&#xA;Toyota, for designs that make it impossible to do the wrong thing. The&#xA;classic example is the power connector shaped so that it only fits one&#xA;way (the right one).&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

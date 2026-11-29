@@ -6,8 +6,29 @@
     <description>Recent content in Home on Shin Kasbe</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 14 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ntrospection.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://ntrospection.com/about/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://ntrospection.com/about/</guid>
+      <description>&lt;p&gt;My name is Santiago, also known as &lt;strong&gt;Shin Kasbe&lt;/strong&gt; on the internet.&#xA;I graduated from uni in Spain as an Industrial (Electrical)&#xA;Engineer. I lived in London for 8,5 years, and now I am back in Madrid&#xA;still working as a staff software engineer at a very big company doing&#xA;network infrastructure. It&amp;rsquo;s reasonably engaging and pays the bills.&lt;/p&gt;&#xA;&lt;p&gt;I like combining knowledge from different domains to create new&#xA;things, specially related to technology, but I am also a big fan of&#xA;the arts. I believe that drawing is a form of understanding. You will&#xA;rarely see me without a sketchbook at hand.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Now</title>
+      <link>https://ntrospection.com/now/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://ntrospection.com/now/</guid>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;Relocating internationally. Personal infrastructure is down.&lt;/li&gt;&#xA;&lt;li&gt;Personal projects are paused. But reading more papers lately, so&#xA;that is good.&lt;/li&gt;&#xA;&lt;li&gt;Playing Death Stranding (very) occasionally.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Languages and error prevention</title>
+      <link>https://ntrospection.com/thoughts/language-and-dsls/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://ntrospection.com/thoughts/language-and-dsls/</guid>
+      <description>&lt;p&gt;I spend a lot of time thinking about the concept of poka-yoke: a&#xA;technique in which you select features in a way that the tool will&#xA;make it impossible for an error to happen. An example I like to give&#xA;is the microwave that cannot physically start if the door is open.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Edu</title>
       <link>https://ntrospection.com/art/edu/</link>
@@ -23,25 +44,11 @@
       <description>&lt;p&gt;I did a lot of conte drawings on newsprint paper in the 2017-&amp;gt;2021&#xA;era, at the time I was pushing hard to get good at portraiture. This&#xA;one is from the later stages of the grind.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Now</title>
-      <link>https://ntrospection.com/now/</link>
-      <pubDate>Sun, 14 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://ntrospection.com/now/</guid>
-      <description>&lt;ul&gt;&#xA;&lt;li&gt;Strength training at a regular cadence. Mostly barbells.&lt;/li&gt;&#xA;&lt;li&gt;Focusing on getting better Tetris.&lt;/li&gt;&#xA;&lt;li&gt;Building more time for personal projects. Computers should be fun.&lt;/li&gt;&#xA;&lt;li&gt;Reading: Notes from a Small Island (Bill Bryson)&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
       <title>Wolf</title>
       <link>https://ntrospection.com/art/wolf/</link>
       <pubDate>Sun, 14 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/art/wolf/</guid>
       <description>&lt;p&gt;Experimenting with toned paper and using white pencil. Intended to be&#xA;just an exercise, ended up gifting this one to a friend who said they&#xA;liked it. Must have been around 2023.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Engineering by substraction/Safety by design</title>
-      <link>https://ntrospection.com/posts/safety-by-design/</link>
-      <pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://ntrospection.com/posts/safety-by-design/</guid>
-      <description>&lt;p&gt;One of the things I remember most fondly from studying industrial&#xA;engineering is learning about poka-yoke: the Japanese term, coined at&#xA;Toyota, for designs that make it impossible to do the wrong thing. The&#xA;classic example is the power connector shaped so that it only fits one&#xA;way (the right one).&lt;/p&gt;</description>
     </item>
     <item>
       <title>Picks</title>
@@ -55,21 +62,14 @@
       <link>https://ntrospection.com/thoughts/say-yes/</link>
       <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/say-yes/</guid>
-      <description>&lt;p&gt;Here is a short Zen story. A man finishes a retreat at a&#xA;monastery and, before leaving, is allowed to make a question. He thinks&#xA;for a while and asks: &amp;ldquo;How do you find peace?&amp;rdquo;. The monk replies: &amp;ldquo;I&#xA;say yes. Whatever happens to me, I say yes.&amp;rdquo;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>About</title>
-      <link>https://ntrospection.com/about/</link>
-      <pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://ntrospection.com/about/</guid>
-      <description>&lt;p&gt;My name is Santiago, also known as &lt;strong&gt;Shin Kasbe&lt;/strong&gt; on the internet.&#xA;I graduated from uni in Spain as an Industrial (Electrical) Engineer&#xA;and dedicate myself mainly to software and art. In my spare time I&#xA;also enjoy skateboarding and tinkering.&lt;/p&gt;&#xA;&lt;p&gt;You can reach me at smr (dot) rambar (at) gmail (dot) com.&lt;/p&gt;</description>
+      <description>&lt;p&gt;A man finishes a retreat at a monastery and, before leaving, is&#xA;allowed to make a question. He thinks for a while and asks: &amp;ldquo;How do&#xA;you find peace?&amp;rdquo;. The monk replies: &amp;ldquo;I say yes. Whatever happens to&#xA;me, I say yes&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Instead of denying the suffering, the monk refuses to add a second&#xA;layer of it by resisting what is already there.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The velocity of ideas</title>
       <link>https://ntrospection.com/thoughts/velocity-ideas/</link>
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/velocity-ideas/</guid>
-      <description>&lt;p&gt;There is a principle in economics called the &lt;strong&gt;&lt;strong&gt;velocity of money&lt;/strong&gt;&lt;/strong&gt;.&#xA;The health of an economy depends less on how much money exists and&#xA;more on how &lt;strong&gt;fast&lt;/strong&gt; that money circulates. A small town where every pound&#xA;changes hands five times a week can outperform a wealthy one where&#xA;everyone sits on their savings. Movement is what creates value, not&#xA;stockpile. I believe ideas work the same way.&lt;/p&gt;</description>
+      <description>&lt;p&gt;The health of an economy depends less on how much money exists and&#xA;more on how fast that money circulates. A small town where every pound&#xA;changes hands five times a week can outperform a wealthy one where&#xA;everyone sits on their savings. Movement, rather than stockpile, is&#xA;what creates value. This is called the &lt;strong&gt;velocity of money&lt;/strong&gt;, and I think&#xA;ideas work the same way.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Knowledge stratums</title>
@@ -90,28 +90,28 @@
       <link>https://ntrospection.com/thoughts/energy-currency/</link>
       <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/energy-currency/</guid>
-      <description>&lt;p&gt;Our currencies used to be backed up by gold, a finite and scarce&#xA;resource. Because the supply of gold would not fluctuate much over&#xA;time, this meant that one could move value across time with &lt;em&gt;relative&lt;/em&gt;&#xA;ease. What a nice property, right? What if we could think those terms&#xA;again?&lt;/p&gt;</description>
+      <description>&lt;p&gt;Our currencies used to be backed up by gold, a finite and scarce&#xA;resource. Because the supply of gold would not fluctuate much over&#xA;time, this meant that one could move value across time with &lt;em&gt;relative&lt;/em&gt;&#xA;ease. What a nice property, right?&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI could teach us to be better humans</title>
       <link>https://ntrospection.com/thoughts/ai-makes-better-humans/</link>
       <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/ai-makes-better-humans/</guid>
-      <description>&lt;p&gt;Until recently I worked with a particularly difficult TL. He fitted&#xA;the sterotype of Silicon Valley psychopath that sees the people around&#xA;them as disposeable tools to achieve his goals. This person was (and&#xA;is) very smart, and was one of the early adopters of AI in my&#xA;environment. Eventually that got him an internal transfer to another&#xA;more AI-centric position so he moved on&amp;hellip; and came back changed.&lt;/p&gt;</description>
+      <description>&lt;p&gt;Until recently I worked with a particularly difficult TL. This person&#xA;was (and is) very smart, and was one of the early adopters of AI in my&#xA;environment. Eventually that got him an internal transfer to another&#xA;more AI-centric position so he moved on&amp;hellip; and came back changed.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How I structure my learning</title>
       <link>https://ntrospection.com/thoughts/learning-and-cycles/</link>
       <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/learning-and-cycles/</guid>
-      <description>&lt;p&gt;The first months after you start exercising you improve regardless of how&#xA;efficiently you train, just because doing &lt;em&gt;anything&lt;/em&gt; is better than&#xA;doing &lt;em&gt;nothing&lt;/em&gt;. These are called &lt;strong&gt;newbie gains&lt;/strong&gt; and they are everywhere:&#xA;we are bound to make rapid progres at pretty much almost anything that&#xA;we start learning deliberately, at least in the beginning. But what&#xA;happens after the newbie gains are over? You need a method. And if you&#xA;are an adult leading a busy life and wanting to dig deep into a new&#xA;pursuit, that method better be good.&lt;/p&gt;</description>
+      <description>&lt;p&gt;The first months after you start exercising you improve regardless of how&#xA;efficiently you train, just because doing &lt;em&gt;anything&lt;/em&gt; is better than&#xA;doing &lt;em&gt;nothing&lt;/em&gt;. These are called &lt;strong&gt;newbie gains&lt;/strong&gt; and they are everywhere:&#xA;we are bound to make rapid progress at pretty much almost anything that&#xA;we start learning deliberately, at least in the beginning. But what&#xA;happens after the newbie gains are over? You need a method. And if you&#xA;are an adult leading a busy life and wanting to dig deep into a new&#xA;pursuit, that method better be good.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Sitename</title>
       <link>https://ntrospection.com/content/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/content/</guid>
-      <description>&lt;div id=&#34;outline-container-headline-1&#34; class=&#34;outline-2&#34;&gt;&#xA;&lt;h2 id=&#34;headline-1&#34;&gt;&#xA;Thoughts&#xA;&lt;/h2&gt;&#xA;&lt;div id=&#34;outline-text-headline-1&#34; class=&#34;outline-text-2&#34;&gt;&#xA;&lt;div id=&#34;outline-container-headline-2&#34; class=&#34;outline-3&#34;&gt;&#xA;&lt;h3 id=&#34;headline-2&#34;&gt;&#xA;Thoughts&#xA;&lt;/h3&gt;&#xA;&lt;/div&gt;&#xA;&lt;div id=&#34;outline-container-headline-3&#34; class=&#34;outline-3&#34;&gt;&#xA;&lt;h3 id=&#34;headline-3&#34;&gt;&#xA;Creative resonance&#xA;&lt;/h3&gt;&#xA;&lt;div id=&#34;outline-text-headline-3&#34; class=&#34;outline-text-3&#34;&gt;&#xA;&lt;p&gt;&#xA;A man finishes a retreat at a monastery and, before leaving, is&#xA;allowed to make a question. He thinks for a while and asks: &amp;#34;How do&#xA;you find peace?&amp;#34;. The monk replies: &amp;#34;I say yes. Whatever happens to&#xA;me, I say yes&amp;#34;.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;Instead of denying the suffering, the monk refuses to add a second&#xA;layer of it by resisting what is already there.&lt;/p&gt;</description>
+      <description>&lt;div id=&#34;outline-container-headline-1&#34; class=&#34;outline-2&#34;&gt;&#xA;&lt;h2 id=&#34;headline-1&#34;&gt;&#xA;Thoughts&#xA;&lt;/h2&gt;&#xA;&lt;div id=&#34;outline-text-headline-1&#34; class=&#34;outline-text-2&#34;&gt;&#xA;&lt;div id=&#34;outline-container-headline-2&#34; class=&#34;outline-3&#34;&gt;&#xA;&lt;h3 id=&#34;headline-2&#34;&gt;&#xA;Thoughts&#xA;&lt;/h3&gt;&#xA;&lt;/div&gt;&#xA;&lt;div id=&#34;outline-container-headline-3&#34; class=&#34;outline-3&#34;&gt;&#xA;&lt;h3 id=&#34;headline-3&#34;&gt;&#xA;Languages and error prevention&#xA;&lt;/h3&gt;&#xA;&lt;div id=&#34;outline-text-headline-3&#34; class=&#34;outline-text-3&#34;&gt;&#xA;&lt;p&gt;&#xA;I spend a lot of time thinking about the concept of poka-yoke: a&#xA;technique in which you select features in a way that the tool will&#xA;make it impossible for an error to happen. An example I like to give&#xA;is the microwave that cannot physically start if the door is open.&lt;/p&gt;&#xA;&lt;p&gt;&#xA;#+hugo:more&lt;/p&gt;&#xA;&lt;div id=&#34;outline-container-headline-4&#34; class=&#34;outline-5&#34;&gt;&#xA;&lt;h5 id=&#34;headline-4&#34;&gt;&#xA;Languages shapes our thinking&#xA;&lt;/h5&gt;&#xA;&lt;div id=&#34;outline-text-headline-4&#34; class=&#34;outline-text-5&#34;&gt;&#xA;&lt;p&gt;&#xA;In my first years after moving to the UK, I noticed that my&#xA;personality changed depending on the language that I used. A friend&#xA;later explained that this is normal, and one of the reasons there is&#xA;value in processing trauma through a second language. But I digress.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

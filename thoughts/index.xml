@@ -6,21 +6,28 @@
     <description>Recent content in Thoughts on Shin Kasbe</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 04 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ntrospection.com/thoughts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Languages and error prevention</title>
+      <link>https://ntrospection.com/thoughts/language-and-dsls/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://ntrospection.com/thoughts/language-and-dsls/</guid>
+      <description>&lt;p&gt;I spend a lot of time thinking about the concept of poka-yoke: a&#xA;technique in which you select features in a way that the tool will&#xA;make it impossible for an error to happen. An example I like to give&#xA;is the microwave that cannot physically start if the door is open.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Creative resonance</title>
       <link>https://ntrospection.com/thoughts/say-yes/</link>
       <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/say-yes/</guid>
-      <description>&lt;p&gt;Here is a short Zen story. A man finishes a retreat at a&#xA;monastery and, before leaving, is allowed to make a question. He thinks&#xA;for a while and asks: &amp;ldquo;How do you find peace?&amp;rdquo;. The monk replies: &amp;ldquo;I&#xA;say yes. Whatever happens to me, I say yes.&amp;rdquo;.&lt;/p&gt;</description>
+      <description>&lt;p&gt;A man finishes a retreat at a monastery and, before leaving, is&#xA;allowed to make a question. He thinks for a while and asks: &amp;ldquo;How do&#xA;you find peace?&amp;rdquo;. The monk replies: &amp;ldquo;I say yes. Whatever happens to&#xA;me, I say yes&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Instead of denying the suffering, the monk refuses to add a second&#xA;layer of it by resisting what is already there.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The velocity of ideas</title>
       <link>https://ntrospection.com/thoughts/velocity-ideas/</link>
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/velocity-ideas/</guid>
-      <description>&lt;p&gt;There is a principle in economics called the &lt;strong&gt;&lt;strong&gt;velocity of money&lt;/strong&gt;&lt;/strong&gt;.&#xA;The health of an economy depends less on how much money exists and&#xA;more on how &lt;strong&gt;fast&lt;/strong&gt; that money circulates. A small town where every pound&#xA;changes hands five times a week can outperform a wealthy one where&#xA;everyone sits on their savings. Movement is what creates value, not&#xA;stockpile. I believe ideas work the same way.&lt;/p&gt;</description>
+      <description>&lt;p&gt;The health of an economy depends less on how much money exists and&#xA;more on how fast that money circulates. A small town where every pound&#xA;changes hands five times a week can outperform a wealthy one where&#xA;everyone sits on their savings. Movement, rather than stockpile, is&#xA;what creates value. This is called the &lt;strong&gt;velocity of money&lt;/strong&gt;, and I think&#xA;ideas work the same way.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Knowledge stratums</title>
@@ -41,21 +48,21 @@
       <link>https://ntrospection.com/thoughts/energy-currency/</link>
       <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/energy-currency/</guid>
-      <description>&lt;p&gt;Our currencies used to be backed up by gold, a finite and scarce&#xA;resource. Because the supply of gold would not fluctuate much over&#xA;time, this meant that one could move value across time with &lt;em&gt;relative&lt;/em&gt;&#xA;ease. What a nice property, right? What if we could think those terms&#xA;again?&lt;/p&gt;</description>
+      <description>&lt;p&gt;Our currencies used to be backed up by gold, a finite and scarce&#xA;resource. Because the supply of gold would not fluctuate much over&#xA;time, this meant that one could move value across time with &lt;em&gt;relative&lt;/em&gt;&#xA;ease. What a nice property, right?&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI could teach us to be better humans</title>
       <link>https://ntrospection.com/thoughts/ai-makes-better-humans/</link>
       <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/ai-makes-better-humans/</guid>
-      <description>&lt;p&gt;Until recently I worked with a particularly difficult TL. He fitted&#xA;the sterotype of Silicon Valley psychopath that sees the people around&#xA;them as disposeable tools to achieve his goals. This person was (and&#xA;is) very smart, and was one of the early adopters of AI in my&#xA;environment. Eventually that got him an internal transfer to another&#xA;more AI-centric position so he moved on&amp;hellip; and came back changed.&lt;/p&gt;</description>
+      <description>&lt;p&gt;Until recently I worked with a particularly difficult TL. This person&#xA;was (and is) very smart, and was one of the early adopters of AI in my&#xA;environment. Eventually that got him an internal transfer to another&#xA;more AI-centric position so he moved on&amp;hellip; and came back changed.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How I structure my learning</title>
       <link>https://ntrospection.com/thoughts/learning-and-cycles/</link>
       <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <guid>https://ntrospection.com/thoughts/learning-and-cycles/</guid>
-      <description>&lt;p&gt;The first months after you start exercising you improve regardless of how&#xA;efficiently you train, just because doing &lt;em&gt;anything&lt;/em&gt; is better than&#xA;doing &lt;em&gt;nothing&lt;/em&gt;. These are called &lt;strong&gt;newbie gains&lt;/strong&gt; and they are everywhere:&#xA;we are bound to make rapid progres at pretty much almost anything that&#xA;we start learning deliberately, at least in the beginning. But what&#xA;happens after the newbie gains are over? You need a method. And if you&#xA;are an adult leading a busy life and wanting to dig deep into a new&#xA;pursuit, that method better be good.&lt;/p&gt;</description>
+      <description>&lt;p&gt;The first months after you start exercising you improve regardless of how&#xA;efficiently you train, just because doing &lt;em&gt;anything&lt;/em&gt; is better than&#xA;doing &lt;em&gt;nothing&lt;/em&gt;. These are called &lt;strong&gt;newbie gains&lt;/strong&gt; and they are everywhere:&#xA;we are bound to make rapid progress at pretty much almost anything that&#xA;we start learning deliberately, at least in the beginning. But what&#xA;happens after the newbie gains are over? You need a method. And if you&#xA;are an adult leading a busy life and wanting to dig deep into a new&#xA;pursuit, that method better be good.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

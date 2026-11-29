@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Shin Kasbe . Engineering by substraction/Safety by design</title>
+<meta name="description" content="One of the things I remember most fondly from studying industrial
+engineering is learning about poka-yoke: the Japanese term, coined at
+Toyota, for designs that make it impossible to do the wrong thing. The
+classic example is the power connector shaped so that it only fits one
+way (the right one).">
+<meta name="HandheldFriendly" content="True">
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" type="text/css" href="/css/main.min.8f6478c5cf83cf10f3b1b9be404a1492fc9a136b0cc4de0c15caec69f9c36729.css">
+
+
+<meta property="og:site_name" content="Shin Kasbe">
+<meta property="og:title" content="Engineering by substraction/Safety by design">
+<meta name="twitter:title" content="Engineering by substraction/Safety by design">
+<meta property="og:description" content="One of the things I remember most fondly from studying industrial
+engineering is learning about poka-yoke: the Japanese term, coined at
+Toyota, for designs that make it impossible to do the wrong thing. The
+classic example is the power connector shaped so that it only fits one
+way (the right one).">
+<meta name="twitter:description" content="One of the things I remember most fondly from studying industrial
+engineering is learning about poka-yoke: the Japanese term, coined at
+Toyota, for designs that make it impossible to do the wrong thing. The
+classic example is the power connector shaped so that it only fits one
+way (the right one).">
+<meta property="og:url" content="http://localhost:1313/posts/safety-by-design/">
+<meta name="twitter:url" content="http://localhost:1313/posts/safety-by-design/">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-04-20T00:00:00&#43;00:00">
+<meta property="article:modified_time" content="2026-04-20T00:00:00&#43;00:00">
+
+<link rel="canonical" href="http://localhost:1313/posts/safety-by-design/">
+</head>
+<body>
+  <div class="site-wrapper"><header class="site-head">
+  <div class="site-head-container">
+    <div id="navigation" class="navigation">
+      <nav class="navigation">
+        <ul class="navigation">
+          
+          <li>
+            <a class="site-head-logo" href="http://localhost:1313/" title="Shin Kasbe">
+                  Shin Kasbe
+            </a>
+          </li>
+
+          
+          <li>
+            <a href="/about" target="_self">About</a>
+          </li>
+          <li>
+            <a href="/art" target="_self">Art</a>
+          </li>
+          <li>
+            <a href="/now" target="_self">Now</a>
+          </li>
+          <li>
+            <a href="/picks" target="_self">Picks</a>
+          </li>
+          <li>
+            <a href="/thoughts" target="_self">Thoughts</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="site-main" class="site-main">
+<article class="post-content post page no-image">
+
+  <header class="post-content-header">
+    <h1 class="post-content-title">Engineering by substraction/Safety by design</h1>
+  </header>
+
+  <div class="post-content-body">
+    <p>One of the things I remember most fondly from studying industrial
+engineering is learning about poka-yoke: the Japanese term, coined at
+Toyota, for designs that make it impossible to do the wrong thing. The
+classic example is the power connector shaped so that it only fits one
+way (the right one).</p>
+<p>These are not warnings. They are not training. They are not
+checklists. They are physical geometries that make the failure mode
+unrepresentable.</p>
+<p>Toyota did not invent poka-yoke because their workers were
+careless. They invented it because they understood that even excellent
+workers, on their four-hundredth repetition of a task, under time
+pressure, occasionally install the part backwards. The jig that only
+fits one way is not an insult to the worker. It is an acknowledgement
+of how humans and systems actually behave under load.
+Software engineers like to imagine they are the exception. We are not.</p>
+<h2 id="your-users-are-carpenters-not-seesaw-experts">Your users are carpenters, not seesaw experts</h2>
+<p>A lot of the software I build is used by experts. But experts in their
+field, not in my system. A structural engineer running a simulation is
+a structural engineer first; the simulation tool is a hammer she picks
+up to do her real job. A bioinformatician running a pipeline is a
+bioinformatician, not a pipeline engineer.</p>
+<p>We tend to flatten everyone who works with a computer into the same
+bucket of &ldquo;technical users&rdquo; and conclude that since they are smart,
+good documentation and sensible defaults are enough. This is a
+category error. The carpenter is not a seesaw expert. She is excellent
+at the thing she is trying to do, and your system is, to her, the
+seesaw she happens to be sitting on while she does it.</p>
+<p>Once you see your users this way, the responsibility shifts. It is not
+their job to master your system&rsquo;s sharp edges. It is your job to
+remove them.</p>
+<h2 id="the-additive-default">The additive default</h2>
+<p>The dominant instinct in our industry is to bolt safety on after the
+fact. A failure mode shows up in production, and the response is
+almost always to add something. A new validation. A warning banner. A
+confirmation dialog. A lint rule. A runbook. An entry in the
+onboarding doc.</p>
+<p>This is what &ldquo;build on top&rdquo; means in practice, and the phrase itself
+reveals the bias. We rarely talk about building through or building
+down or building less. Addition feels like progress. Subtraction feels
+like loss.</p>
+<p>Business velocity makes this worse. When the clock is ticking,
+discovering a failure mode in production is cheaper, in the short
+term, than designing it out up front. So we ship, we discover, we
+patch. The system grows a crust of defensive logic, each layer a
+monument to a failure mode that should never have been representable
+in the first place.</p>
+<p>The result is a system that is technically safe and fundamentally
+fragile. Every new feature has to navigate the crust. Every change
+risks waking up one of the sleeping validators. The cost is invisible
+on any quarterly review, but it compounds.</p>
+<h2 id="the-subtractive-move">The subtractive move</h2>
+<p>The smallest version of the move I am describing is something every
+programmer has done: replacing a string with an enum.
+The moment you do it, a whole space of illegal values simply ceases to
+exist. The validation branches that guarded against &ldquo;Activee&rdquo; and
+&ldquo;ACTIVE &quot; and &ldquo;activated&rdquo; become unnecessary — not because you handled
+them, but because they are no longer expressible. You did not add a
+check. You removed the need for one.
+This is the move, in miniature. And it scales.
+Richer type systems let you make whole classes of bugs
+unrepresentable: optionality, ownership, units, state machines. At the
+far end of the spectrum, people use tools like TLA+ to mathematically
+prove that certain defects cannot occur in a distributed system. These
+are not different philosophies. They are the same philosophy applied
+at increasing levels of rigor: shape the structure so that the broken
+state has nowhere to live.</p>
+<p>The best check is the one you did not need to write, because the thing
+it would have checked for is impossible.</p>
+<h2 id="subtraction-has-teeth">Subtraction has teeth</h2>
+<p>Here is the honest part. Designing like this is harder than it sounds,
+and not because the technique is difficult. It is because removing
+capability is politically difficult.</p>
+<p>Someone shipped that feature. Someone, somewhere, is using the
+permissive string interface. Roadmaps reward addition; nobody gets
+promoted for deleting an API surface. Saying &ldquo;we should make this
+narrower&rdquo; in a meeting will almost always be met with &ldquo;but what about
+the user who needs…&rdquo;. The additive path is always the path of least
+organisational resistance.</p>
+<p>So this is not really a technique. It is a discipline, and it costs
+something to practice. It requires you to defend the shape of the
+system against the constant pressure to grow it. It requires you to
+treat the design of the interface as seriously as the design of the
+internals, because the interface is where the failure modes are born.</p>
+<p>I do not think most teams will choose this path by default, and I am
+not sure they should. But the teams that build things that last, in my
+experience, are the ones whose architects are willing to fight for
+subtraction. They understand that every failure mode you designed out
+up front is a check, a warning, a post-mortem and a pager alert you
+will never have to write.</p>
+<p>That is what safety by design actually means. Not adding more
+guards. Building a system where the guards were never needed in the
+first place.</p>
+  </div>
+
+  <div class="post-meta">
+    <time datetime="2026-04-20">20 April 2026</time>
+  </div>
+
+</article>
+</main><footer class="site-foot">
+  <hr>
+  <div class="footer-columns">
+    <div id="footer-links">
+      <a href="http://localhost:1313/">&copy; 2026 Shin Kasbe</a>
+      <br><br>
+    </div>
+  </div>
+  <hr>
+</footer>
+</div>
+</body>
+</html>

@@ -2,41 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ntrospection.com/about/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ntrospection.com/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ntrospection.com/now/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ntrospection.com/thoughts/language-and-dsls/</loc>
+    <lastmod>2026-10-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ntrospection.com/thoughts/</loc>
+    <lastmod>2026-10-27T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ntrospection.com/art/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ntrospection.com/art/edu/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://ntrospection.com/</loc>
-    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://ntrospection.com/art/model/</loc>
-    <lastmod>2026-06-14T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ntrospection.com/now/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ntrospection.com/art/wolf/</loc>
     <lastmod>2026-06-14T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ntrospection.com/posts/safety-by-design/</loc>
-    <lastmod>2026-04-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ntrospection.com/posts/</loc>
-    <lastmod>2026-04-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ntrospection.com/picks/</loc>
     <lastmod>2026-04-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ntrospection.com/thoughts/say-yes/</loc>
     <lastmod>2026-04-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ntrospection.com/thoughts/</loc>
-    <lastmod>2026-04-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ntrospection.com/about/</loc>
-    <lastmod>2026-03-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ntrospection.com/thoughts/velocity-ideas/</loc>
     <lastmod>2026-03-27T00:00:00+00:00</lastmod>

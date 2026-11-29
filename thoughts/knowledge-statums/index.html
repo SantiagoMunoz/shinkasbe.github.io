@@ -76,33 +76,30 @@ and carries a deep lesson about how information degrades.">
 starts at one end of a chain, gets whispered from person to person and
 by the time it gets to the other end its completely mangled. Its fun,
 and carries a deep lesson about how information degrades.</p>
-<p>You have also probably either made or received a photocopy of a photocopy
-at some point. Grainy, thick, sometime distorted to the point of it
-almost being illegible. Each time it goes through the machine it gets
-artifacts, which then live on and get amplified in all succesive iterations.</p>
 <h2 id="a-lesson-from-timekeeping">A lesson from timekeeping</h2>
 <p>In the <em>Network Time Protocol (NTP)</em> the atomic clocks are the &ldquo;source
-of truth&rdquo;: as close as we can get to accurate time. They call this
+of truth&rdquo;: as close as we can get to accurate time. This is called
 &ldquo;Stratum 0&rdquo;. A clock that directly follows the atomic clock is
 considered &ldquo;Stratum 1&rdquo;. A succesive clock that uses &ldquo;Stratum 1&rdquo; as a
-reference is a &ldquo;Stratum 2&rdquo; and so on and so forth.</p>
-<p>NTP cannot eliminate the  drift, but it can build a heuristic to
-easily understand where we are in relation to &ldquo;true time&rdquo;. A &ldquo;Stratum
-3&rdquo; emits a  metric that informs users about its accuracy, instead of
-pretending its the atomic clock.</p>
+reference is a &ldquo;Stratum 2&rdquo; and so on and so forth. With each
+successive step we get a bit further from &ldquo;perfect time&rdquo;, like a
+photocopy of a photocopy.</p>
+<p>The deviation from the atomic clock cannot be removed, but NTP
+provides a powerful heuristic to easily understand where we are in
+relation to &ldquo;true time&rdquo;.</p>
 <h2 id="an-application-to-knowledge">An application to knowledge</h2>
-<p>Everything we know sits in some relative &ldquo;stratum&rdquo; in relation to the
+<p>Everything we know also sits in some relative &ldquo;stratum&rdquo; in relation to the
 ground truth of reality. If I run an experiment, the information I
-learn from it is &ldquo;Stratum 1&rdquo;. If instead, I read about an experiment
+learn from it is &ldquo;Stratum 1&rdquo;. If I read about an experiment
 from a well reviewed and trusted paper, I am at &ldquo;Stratum 2&rdquo;. &ldquo;Stratum
-3&rdquo; could be reading an article summarizing the paper, then listening to
+3&rdquo; could be reading an article summarizing the paper, and then listening to
 someone talk about it over coffee would be &ldquo;Stratum 4&rdquo;. You get the idea.</p>
+<h2 id="we-have-to-know-where-we-stand">We have to know where we stand</h2>
 <p>There is nothing wrong about holding Stratum 3 knowledge: most of our
 knowledge about the world is already indirect. The problem is when we
-lose track of which &ldquo;stratum&rdquo; we are in, or even worse stop caring.</p>
-<h2 id="we-have-to-know-where-we-stand">We have to know where we stand</h2>
-<p>I think this is specially relevant with the rise of the internet and AI
-tools. It is easier than ever to get what <em>feels</em> like &ldquo;Stratum 1&rdquo;
+lose track of which &ldquo;stratum&rdquo; we are in, or even worse&hellip; we stop caring.</p>
+<p>I think this is specially relevant with the rise of the internet and
+technology. It is easier than ever to get what <em>feels</em> like &ldquo;Stratum 1&rdquo;
 information: confident, articulate, no visible uncertaintly&hellip; but we
 cannot observe the chain that produced it.</p>
 <p>More than ever we carry the responsibility of knowing in which stratum
